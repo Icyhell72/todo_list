@@ -1,8 +1,8 @@
-# To-Do List Mobile App 🚀
+# To-Do List Mobile App
 
 Welcome to my first Flutter project! This is a beautifully animated, fully functional To-Do List application. It is designed to be simple, beginner-friendly, and very robust.
 
-## 🌟 Features
+## Features
 - **Task Management**: Create, Read, Update, and Delete tasks effortlessly.
 - **Data Persistence**: Your tasks are saved locally on your device! If you close the app, your data remains safely stored.
 - **Animated Progress Dashboard**: A sleek circular chart tracks your completion percentage in real-time.
@@ -12,7 +12,7 @@ Welcome to my first Flutter project! This is a beautifully animated, fully funct
 
 ---
 
-## 🛠️ Prerequisites & Installation
+## Prerequisites & Installation
 
 If it's your first time working with Flutter like me, you'll need to set up your environment first.
 
@@ -44,7 +44,7 @@ If it's your first time working with Flutter like me, you'll need to set up your
 
 ---
 
-## 🏗️ Project Architecture
+## Project Architecture
 
 As a beginner, it helps to understand how the code is organized. Here is how I structured this project:
 
@@ -56,7 +56,7 @@ As a beginner, it helps to understand how the code is organized. Here is how I s
 
 ---
 
-## 📚 Resources & Useful Documentation
+## Resources & Useful Documentation
 
 While building this, I relied on some incredible resources. If you want to learn more about the techniques used here, check these out:
 
